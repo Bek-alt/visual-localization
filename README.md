@@ -141,3 +141,4 @@ p₂ = H · p₁  (homogeneous coordinates)
 
 ## ⚠️ Disclaimer
 Built as a portfolio/learning project. Not production-ready.
+# visual-localization
